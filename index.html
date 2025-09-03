@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jtg-assignment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+ 
+  <!-- Heaader  -->
+   
+  <header class="site-header flex">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Brand">
+         
+        <div class="logo-box" aria-hidden="true">JTGeats</div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home-kitchen">Home </a></li>
+          <li><a href="#popular-items">About</a></li>
+          <li><a href="#video-section">Menu</a></li>
+          <li><a href="#contact">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div id="open-request-modal" class="btn btn-light">
+        <a href="#"><img src="assets/Seach and cart.png" alt=""></a>
+         
+      </div>
+    </div>
+  </header>
+
+  <!-- ================================================================== -->
+  <!-- Hero                                                               -->
+  <!-- ================================================================== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>Authentic Home</h1>
+        <h1>food in India</h1>
+        <p> JTGeats is a courier service in which authentic home cook food is delivered to a customer</p>
+
+        <form class="hero-search" action="#" onsubmit="return false;">
+          <label class="sr-only" for="hero-search-input">Search dishes</label>
+          <input id="hero-search-input" type="text" placeholder="Search for dishes..." />
+          <button type="button" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+
+      
+      <div class="hero-illustration img-placeholder"></div>
+      <img src="assets/cuate.png" >
+    </div>
+  </section>
+
+
+  <!-- Home Kitchen Grid (static cards)                                   -->
+  <!-- ================================================================== -->
+  <main>
+    <section id="home-kitchen" class="section">
+      <div class="container">
+        <h2 class="section-title">Home Kitchen</h2>
+
+         <div class="grid cards-grid">
+           <article class="card">
+            
+            <div class="card-media img-placeholder"><img src="assets/unsplash_UxRhrU8fPHQ.png" alt=""></div>
+            <div class="card-body">
+              <h3 class="card-title">Veg Mix Platter</h3>
+              <p class="card-sub">Fresh veggies with herbs.</p>
+              <div class="card-meta">
+                <span class="price">₹199</span>
+                <button class="mini-btn" type="button" aria-label="Add">+</button>
+              </div>
+            </div>
+          </article>
+
+           <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_33GPuoFI7v8.png" alt=""></div><div class="card-body"><h3 class="card-title">PanHome made pizza</h3><p class="card-sub">Smoky &amp; tender.</p><div class="card-meta"><span class="price">₹249</span><button class="mini-btn" type="button">+</button></div></div></article>
+
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_60nzTP7_hMQ.png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Crispy goodness.</p><div class="card-meta"><span class="price">₹149</span><button class="mini-btn" type="button">+</button></div></div></article>
+
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_CbNAuxSZTFo (1).png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Rich &amp; hearty.</p><div class="card-meta"><span class="price">₹179</span><button class="mini-btn" type="button">+</button></div></div></article>
+
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_CbNAuxSZTFo.png" alt=""></div><div class="card-body"><h3 class="card-titleHome made pizza</h3><p class="card-sub">Aromatic rice.</p><div class="card-meta"><span class="price">₹299</span><button class="mini-btn" type="button">+</button></div></div></article>
+
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_MqT0asuoIcU (1).png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Soft &amp; light.</p><div class="card-meta"><span class="price">₹99</span><button class="mini-btn" type="button">+</button></div></div></article>
+
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_CbNAuxSZTFo.png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Buttery layers.</p><div class="card-meta"><span class="price">₹129</span><button class="mini-btn" type="button">+</button></div></div></article>
+
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_MqT0asuoIcU.png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Street favorite.</p><div class="card-meta"><span class="price">₹139</span><button class="mini-btn" type="button">+</button></div></div></article>
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_sejqj6Eaqe8.png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Street favorite.</p><div class="card-meta"><span class="price">₹139</span><button class="mini-btn" type="button">+</button></div></div></article>
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_UxRhrU8fPHQ.png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Street favorite.</p><div class="card-meta"><span class="price">₹139</span><button class="mini-btn" type="button">+</button></div></div></article>
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_Y6OgisiGBjM (1).png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Street favorite.</p><div class="card-meta"><span class="price">₹139</span><button class="mini-btn" type="button">+</button></div></div></article>
+          <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_UxRhrU8fPHQ.png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Street favorite.</p><div class="card-meta"><span class="price">₹139</span><button class="mini-btn" type="button">+</button></div></div></article>
+                    <article class="card"><div class="card-media img-placeholder"><img src="assets/unsplash_CbNAuxSZTFo.png" alt=""></div><div class="card-body"><h3 class="card-title">Home made pizza</h3><p class="card-sub">Buttery layers.</p><div class="card-meta"><span class="price">₹129</span><button class="mini-btn" type="button">+</button></div></div></article>
+
+        </div>
+      </div>
+    </section>
+
+     <!-- Popular Items (Carousel)                                           -->
+    <!-- ================================================================== -->
+   <section id="popular-items" class="section">
+  <div class="container">
+    <h2 class="section-title" style="text-align:center;">Popular Items</h2>
+
+    <!-- CAROUSEL -->
+    <div class="carousel">
+       <button class="carousel-btn prev" aria-label="Previous">&#10094;</button>
+
+       <div class="carousel-track">
+
+        <!--  1 -->
+        <article class="card slide">
+          <div class="card-media img-placeholder">
+          
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Home made pizza</h3>
+
+            <div class="chip-row">
+              <span class="chip">★ 4.7</span>
+              <span class="chip">(50-79 min)</span>
+            </div>
+
+            <div class="card-meta">
+              <span class="price">₹190</span>
+              <div class="qty">
+                <button class="qty-btn" type="button">−</button>
+                <span>1</span>
+                <button class="qty-btn" type="button">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="card slide">
+          <div class="card-media img-placeholder">
+             
+            <span class="discount-badge">20%</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Tandoori Chicken</h3>
+
+            <div class="chip-row">
+              <span class="chip">★ 4.3</span>
+              <span class="chip">(15-29 min)</span>
+            </div>
+
+            <div class="card-meta">
+              <span class="price">₹184</span>
+              <button class="mini-btn" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="card slide">
+          <div class="card-media img-placeholder">
+             
+            <span class="discount-badge">50%</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Chilli Chicken</h3>
+
+            <div class="chip-row">
+              <span class="chip">★ 4.1</span>
+              <span class="chip">(30-40 min)</span>
+            </div>
+
+            <div class="card-meta">
+              <span class="price">₹116</span>
+              <button class="mini-btn" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+          
+
+        <article class="card slide">
+          <div class="card-media img-placeholder">
+            
+            <span class="discount-badge">20%</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Tandoori Chicken</h3>
+
+            <div class="chip-row">
+              <span class="chip">★ 4.3</span>
+              <span class="chip">(15-29 min)</span>
+            </div>
+
+            <div class="card-meta">
+              <span class="price">₹184</span>
+              <button class="mini-btn" type="button">+</button>
+            </div>
+          </div>
+        </article>
+         
+
+        <article class="card slide">
+          <div class="card-media img-placeholder">
+             
+            <span class="discount-badge">20%</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Tandoori Chicken</h3>
+
+            <div class="chip-row">
+              <span class="chip">★ 4.3</span>
+              <span class="chip">(15-29 min)</span>
+            </div>
+
+            <div class="card-meta">
+              <span class="price">₹184</span>
+              <button class="mini-btn" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card slide">
+          <div class="card-media img-placeholder">
+             
+            <span class="discount-badge">20%</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Tandoori Chicken</h3>
+
+            <div class="chip-row">
+              <span class="chip">★ 4.3</span>
+              <span class="chip">(15-29 min)</span>
+            </div>
+
+            <div class="card-meta">
+              <span class="price">₹184</span>
+              <button class="mini-btn" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card slide">
+          <div class="card-media img-placeholder">
+             
+            <span class="discount-badge">20%</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Tandoori Chicken</h3>
+
+            <div class="chip-row">
+              <span class="chip">★ 4.3</span>
+              <span class="chip">(15-29 min)</span>
+            </div>
+
+            <div class="card-meta">
+              <span class="price">₹184</span>
+              <button class="mini-btn" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Right arrow -->
+      <button class="carousel-btn next" aria-label="Next">&#10095;</button>
+    </div>
+
+    <!-- Buttons belo -->
+    <div class="popular-ctas">
+      <button id="popular-cancel" class="btn btn-light" type="button">Cancel</button>
+      <button id="popular-submit" class="btn btn-primary" type="button">Submit Request</button>
+    </div>
+  </div>
+</section>
+
+
+    <!-- ================================================================== -->
+    <!-- Video Section                                                       -->
+     <section id="video-section" class="section section-contrast">
+      <div class="container">
+        <div class="centered">
+          <h2 class="section-title">We are providing best home cooked food delivery service.</h2>
+          <p class="muted">Tap the video to play/pause. A play icon shows when paused.</p>
+        </div>
+
+        <div class="video-wrap">
+           <img id="promo-video" src="assets/pexels-pixabay-357737 1.png" alt="Promo Video Thumbnail">
+          <button class="video-overlay">▶</button>
+          </video>
+           <button class="video-overlay" aria-label="Play video">
+            <!-- simple triangle   -->
+            <span class="play-icon"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="contact-section">
+  <div class="contact-container">
+    <!-- Left Side - Form -->
+    <div class="contact-form">
+      <h2>Do you have a question<br>or want to become a seller?</h2>
+      <p>Fill this form and our manager will contact you next 48 hours.</p>
+
+      <form>
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" name="name" required>
+          <input type="email" placeholder="Your e-mail" name="email" required>
+        </div>
+        <textarea placeholder="Your message" name="message" required></textarea>
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+
+    <!-- Right Side - Image -->
+    <div class="contact-image">
+      <!-- Replace src with your PNG path -->
+      <img src="assets/Food_delivery_cute_man_riding_motorcycles_cartoon_art_illustration 2.png" alt="Delivery Illustration">
+    </div>
+  </div>
+</section>
+  </main>
+
+  <!-- ================================================================== -->
+  <!-- Footer                                                              -->
+  <!-- ================================================================== -->
+  <footer class="site-footer">
+  <div class="footer-logo">JTGeats</div>
+  
+  <ul class="footer-nav">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Menu</a></li>
+    <li><a href="#">Blog</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  
+  <div class="footer-social">
+    <a href="#"><img src="assets/fb.svg" alt="Facebook"></a>
+    <a href="#"><img src="assets/insta.svg" alt="Instagram"></a>
+  </div>
+</footer>
+
+
+  <!-- ================================================================== -->
+  <!-- Request Dish  accessible)                     -->
+  <!-- ================================================================== -->
+  <div id="request-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="request-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog" role="document">
+      <button class="modal-close" aria-label="Close">&times;</button>
+
+      <h3 id="request-title">Request a Dish</h3>
+      <p class="muted">Tell us what you’d like and we’ll get back to you.</p>
+
+      <form class="request-form" action="#" onsubmit="return false;">
+        <label>
+          <span class="label">Dish Name</span>
+          <input type="text" placeholder="e.g., Palak Paneer">
+        </label>
+        <label>
+          <span class="label">Details</span>
+          <textarea rows="3" placeholder="Ingredients, spice level, portion size..."></textarea>
+        </label>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-light js-close-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary js-close-modal">Submit Request</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+ 
+  <script src="script.js"></script>
+</body>
+</html>
